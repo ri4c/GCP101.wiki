@@ -1,0 +1,1 @@
+- [TOC](https://ri4c.com/gcp101/toc/)
